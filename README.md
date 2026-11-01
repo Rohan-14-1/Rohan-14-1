@@ -22,7 +22,7 @@
 
 ---
 
-## 🎯 Current Focus
+## 🎯 Current Focus.
 - 🔭 Working on: AI-based real-world projects.  
 - 🌱 Learning: Deep Learning and NLP.  
 - 🤝 Open for: Collaboration on AI/ML projects.  
