@@ -66,7 +66,7 @@
 
 ---
 
-### ⚖️ Generative AI for Legal Docs
+### ⚖️ Generative AI for Legal Docs.
 - Simplifies contracts & extracts key clauses.  
 - Performs compliance checks using LLMs & NLP.  
 - **Tech:** NLP, OCR, LLM.
