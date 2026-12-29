@@ -139,7 +139,7 @@
 ---
 
 ## 🏆 Achievements
-- 🥇 Built AI-based real-world projects.  
+- 🥇 Built AI-based real-world projects 
 - 📜 Continuously learning ML & AI.  
 - 🚀 Creating impactful solutions.  
 
